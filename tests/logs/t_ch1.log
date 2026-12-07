@@ -1,0 +1,45 @@
+boot ms 1115
+step0 L’appel des ténèbres :: Prendre votre baguette sur le bureau
+prompt Prendre votre baguette
+after E L’appel des ténèbres :: Allumer votre baguette avec Lumos (touche L) true
+after L L’appel des ténèbres :: Lire la lettre au sceau noir dans la salle des potions lumos true
+shot out/t_ch1_0_lumos.png
+letter ok:Lire la lettre au sceau noir
+mode ui panel=letter
+shot out/t_ch1_1_letter.png
+mode after esc play L’appel des ténèbres :: Préparer une potion de soin au chaudron (récoltez les ingrédients sur les étagères)
+ok:Récolter : Racine d'asphodèle, Armoise amère | ok:Récolter : Ortie séchée, Armoise amère | ok:Récolter : Racine d'asphodèle, Ortie séchée
+ings {"asphodele":2,"armoise":2,"ortie":2}
+cauldron ok:Préparer une potion au chaudron cauldron
+shot out/t_ch1_2_cauldron.png
+brewmsg Potion de soin ajoutée à l'inventaire. heal= 2
+step L’appel des ténèbres :: Trouver le passage secret caché dans vos appartements
+shelf ok:Tirer le livre « Histoire des Princes »
+shot out/t_ch1_3_shelfcine.png
+step L’appel des ténèbres :: Suivre le passage du Prince jusqu’aux cachots de Serpentard
+walk AZERTY Z [ '-25.00', '0.00', '-6.60' ] -> [ '-25.00', '0.00', '-7.11' ] zone passage
+shot out/t_ch1_4_passage.png
+fps 20 scale=undefined time=3.3
+step Les gardiens de pierre :: Neutraliser les armures enchantées qui patrouillent dans les cachots actors armor1:enemy:70,armor2:enemy:70,armor3:enemy:60
+shot out/t_ch1_5_combat0.png
+fight 70 stun=0.0 mode=combat playerHp=110
+fight 56 stun=2.9 mode=combat playerHp=110
+shot out/t_ch1_6_combat1.png
+fight 46 stun=2.5 mode=combat playerHp=110
+fight 36 stun=2.0 mode=combat playerHp=110
+fight 18 stun=4.9 mode=combat playerHp=110
+fight 8 stun=4.5 mode=combat playerHp=110
+armor1 alive? false count {"m1_wake":0,"m1_dungeons":1,"sec_pages":0,"sec_passages":0}
+step Les gardiens de pierre :: Révéler la porte invisible du couloir à la lumière de Lumos
+runes prompt Toucher les runes lumineuses
+ok:Toucher les runes lumineuses
+shot out/t_ch1_7_runedoor.png
+step Les gardiens de pierre :: Étudier la carte des passages runiques
+zone runeRoom
+ok:Étudier la carte des runes
+step Les gardiens de pierre :: Monter par l’escalier des cachots jusqu’au Hall d’entrée
+step Les secrets de Poudlard :: Parler à Hagrid dans le Hall d’entrée {"active":["sec_pages","sec_passages","m2_hall"],"step":{"m1_wake":6,"m1_dungeons":4,"sec_pages":0,"sec_passages":0,"m2_hall":0},"ch":2}
+save true chapter 2
+shot out/t_ch1_8_entrance.png
+PAGE ERRORS 0
+CONSOLE 0

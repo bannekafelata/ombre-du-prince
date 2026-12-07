@@ -1,0 +1,12 @@
+boot ms 1091
+shot out/t_vis_0_intro1.png
+shot out/t_vis_1_intro2.png
+shot out/t_vis_2_fp.png
+shot out/t_vis_3_greathall.png
+shot out/t_vis_4_library.png
+shot out/t_vis_5_lair.png
+shot out/t_vis_6_greathall_low.png
+shot out/t_vis_7_greathall_ultra.png
+audio running
+PAGE ERRORS 0
+CONSOLE 0

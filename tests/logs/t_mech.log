@@ -1,0 +1,76 @@
+boot ms 1064
+OK    AZERTY Z (code KeyW) avance  — {"x":33,"y":0,"z":0,"zone":"corridor"}
+OK    AZERTY Q (code KeyA) va à gauche  — {"x":30,"y":0,"z":-1.41,"zone":"corridor"}
+OK    S recule  — {"x":27,"y":0,"z":0,"zone":"corridor"}
+OK    Flèche haut avance  — {"x":33,"y":0,"z":0,"zone":"corridor"}
+OK    AZERTY M (code Semicolon, touche m) ouvre la carte
+shot out/t_mech_0_map.png
+OK    QWERTY M ouvre la carte
+OK    M referme la carte
+OK    Touche i ouvre inventory
+shot out/t_mech_1_inventory.png
+OK    Touche j ouvre journal
+shot out/t_mech_2_journal.png
+OK    Touche Tab ouvre grimoire
+shot out/t_mech_3_grimoire.png
+OK    Touche k ouvre skills
+shot out/t_mech_4_skills.png
+OK    Retour au jeu après Échap
+OK    Mur nord du couloir bloque (z<2)  — {"x":30,"y":0,"z":1.66,"zone":"corridor"}
+OK    Mur ouest des appartements bloque  — {"x":-29.66,"y":0,"z":1.2,"zone":"quarters"}
+OK    Bibliothèque fermée bloque le passage  — {"x":-25,"y":0,"z":-5.11,"zone":"quarters"}
+OK    Bibliothèque ouverte : on entre dans le passage  — {"x":-25,"y":0,"z":-13.2,"zone":"passage"}
+OK    Escalier des cachots gravi  — {"x":63.2,"y":8,"z":-23.2,"zone":"entrance"}
+OK    V : première personne
+shot out/t_mech_5_fp.png
+OK    Position inchangée au changement de caméra  — 63.2,8.0,-23.2
+OK    V : troisième personne
+OK    Stupéfix immobilise  — {"hp":186,"stun":3,"disarm":0,"incap":0,"faction":"enemy","alive":true,"marked":0,"imp":0}
+OK    Expelliarmus désarme  — {"hp":190,"stun":0,"disarm":4,"incap":0,"faction":"enemy","alive":true,"marked":0,"imp":0}
+OK    Sectumsempra (3 lames, ×2 sur cible immobilisée)  — avant 186 après {"hp":14.4,"stun":2.7,"disarm":0,"incap":0,"faction":"enemy","alive":true,"marked":0,"imp":0}
+OK    Enchaînement détecté  — 1
+OK    Endoloris neutralise un adulte  — {"hp":188,"stun":0,"disarm":0,"incap":5,"faction":"enemy","alive":true,"marked":0,"imp":0}
+OK    Imperium : la cible devient alliée  — {"hp":200,"stun":0,"disarm":0,"incap":0,"faction":"ally","alive":true,"marked":0,"imp":12}
+shot out/t_mech_6_imperium.png
+OK    Légilimancie marque la cible  — {"hp":200,"stun":0,"disarm":0,"incap":0,"faction":"enemy","alive":true,"marked":8,"imp":0}
+OK    Avada Kedavra vainc une armure (non graphique)  — {"hp":0,"stun":0,"disarm":0,"incap":0,"faction":"enemy","alive":false,"marked":0,"imp":0}
+OK    Recharge Avada 45 s  — 44.8
+OK    Avada sans effet sur un élève  — {"hp":50,"stun":0,"disarm":0,"incap":0,"faction":"enemy","alive":true,"marked":0,"imp":0}
+OK    Boss résiste à Avada (dégâts partiels)  — {"hp":492,"stun":0,"disarm":0,"incap":0,"faction":"enemy","alive":true,"marked":0,"imp":0}
+OK    Protego levé tôt : sort bloqué, PV intacts  — {"hp":100,"max":100,"blocks":1,"reflects":0}
+OK    Protego levé au dernier moment : renvoi parfait  — {"hp":100,"max":100,"blocks":0,"reflects":1}
+OK    Sort ennemi blesse sans bouclier  — 91
+OK    Grille de la cellule bloque à pied  — {"x":22,"y":0,"z":-2.41,"zone":"corridor"}
+OK    Fumée noire traverse les barreaux  — {"x":22,"y":0,"z":-7.66,"zone":"cell3","smoke":true}
+OK    Reprise de forme humaine  — {"smoke":false,"prompt":"Récolter : Mèche de cheveux d'un préfet, Sisymbre"}
+OK    Potion heal  — {"ok":true,"hp":110,"buffs":"{\"invisible\":0,\"speed\":0,\"resist\":0,\"felix\":0,\"regen\":0,\"poly\":0}"}
+OK    Potion regen  — {"ok":true,"hp":50,"buffs":"{\"invisible\":0,\"speed\":0,\"resist\":0,\"felix\":0,\"regen\":30,\"poly\":0}"}
+OK    Potion invis  — {"ok":true,"hp":50,"buffs":"{\"invisible\":25,\"speed\":0,\"resist\":0,\"felix\":0,\"regen\":29.95,\"poly\":0}"}
+OK    Potion speed  — {"ok":true,"hp":50,"buffs":"{\"invisible\":24.95,\"speed\":30,\"resist\":0,\"felix\":0,\"regen\":29.9,\"poly\":0}"}
+OK    Potion resist  — {"ok":true,"hp":50,"buffs":"{\"invisible\":24.9,\"speed\":29.95,\"resist\":40,\"felix\":0,\"regen\":29.849999999999998,\"poly\":0}"}
+OK    Potion felix  — {"ok":true,"hp":50,"buffs":"{\"invisible\":24.849999999999998,\"speed\":29.9,\"resist\":39.95,\"felix\":60,\"regen\":29.799999999999997,\"poly\":0}"}
+OK    Potion poly  — {"ok":true,"hp":50,"buffs":"{\"invisible\":24.799999999999997,\"speed\":29.849999999999998,\"resist\":39.900000000000006,\"felix\":59.95,\"regen\":29.749999999999996,\"poly\":90}"}
+OK    Mauvais ingrédients : préparation ratée  — La préparation tourne et noircit : mauvais ingrédients. Ils sont perdus.
+secrets {"runes":"ok:Toucher les runes lumineuses","statue":"ok:Murmurer le mot de passe de Bellatrix","fire":"ok:Tirer la chaîne du foyer","slide":"ok:Examiner l'étagère (un livre noir dépasse)","garg":"ok:Parler à la gargouille"}
+OK    Porte des runes mène à la salle des runes  — {"x":30,"y":0,"z":7.06,"zone":"runeRoom"}
+OK    Statue du serpent : tunnel vers le repaire  — {"x":45,"y":-5,"z":16.2,"zone":"lairTunnel"}
+OK    Cheminée : passage vers la niche  — {"x":5.74,"y":8.6,"z":-48.5,"zone":"niche"}
+OK    Gargouille : escalier vers le bureau  — {"x":85.5,"y":16.24,"z":-84.34,"zone":"gargoyle"}
+OK    Étagère coulissante : passage vers l’escalier caché  — {"x":129.66,"y":16.5,"z":-52.3,"zone":"library"}
+OK    Escalier caché mène à la mezzanine  — {"x":128.9,"y":21,"z":-32.14,"zone":"library"}
+OK    Tableau du chevalier : passage vers la salle des trophées  — {"x":85.2,"y":24,"z":-22.74,"zone":"trophy"}
+OK    Levier : l’escalier mobile pivote
+mode avant pause paused dlg=false cine=false
+OK    Échap met en pause
+shot out/t_mech_7_pause.png
+OK    Le temps de jeu est figé en pause
+OK    Reprendre
+OK    Chargement : position, drapeaux, XP, sorts restaurés  — {"pos":[30,0.1,0],"flag":42,"xp":77,"spells":10}
+OK    Bouton Continuer actif après rechargement  — Chapitre 1 — L’appel des ténèbres · Niveau 4 · Cachots de Serpentard · 07/12/2026 13:49:36
+OK    Continuer recharge la partie  — {"mode":"play","flag":42,"chapter":1,"pos":[30,0.1,0]}
+shot out/t_mech_8_continue.png
+OK    Redimensionnement 900×600  — {"w":900,"h":600,"aspect":1.5}
+shot out/t_mech_9_resize.png
+RÉSUMÉ 60 OK / 60
+PAGE ERRORS 0
+CONSOLE 0

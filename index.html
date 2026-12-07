@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harry Potter — L’Ombre du Prince (fan game non officiel)</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="game" tabindex="0"></canvas>
+<div id="ui">
+  <div id="loading">
+    <h1>HARRY POTTER</h1><h2>L’OMBRE DU PRINCE</h2><div class="sub">SHADOW OF THE PRINCE</div>
+    <div id="load-bar"><i></i></div><div id="load-label">Chargement…</div>
+    <div class="disclaimer">Fan game non officiel, gratuit et non commercial. Non affilié à J.K. Rowling, Warner Bros. ou Wizarding World. Tous les éléments graphiques et sonores sont originaux.</div>
+  </div>
+
+  <div id="menu" class="hidden"><div class="mbox">
+    <svg class="crest" viewBox="0 0 74 88"><path d="M37 2 L70 12 L68 50 Q60 76 37 86 Q14 76 6 50 L4 12 Z" fill="#163D32" stroke="#D9A441" stroke-width="2"/><path d="M24 62 Q14 52 26 44 Q40 36 30 28 Q22 20 38 16 Q50 14 48 22" fill="none" stroke="#A8ADB4" stroke-width="4" stroke-linecap="round"/><circle cx="47" cy="22" r="3.5" fill="#A8ADB4"/></svg>
+    <h1>HARRY POTTER</h1><h2>L’OMBRE DU PRINCE</h2><div class="sub">SHADOW OF THE PRINCE</div>
+    <div class="menu-list">
+      <button data-a="new">Nouvelle partie</button>
+      <button data-a="continue" id="btn-continue">Continuer</button><div id="continue-info"></div>
+      <button data-a="settings">Paramètres</button>
+      <button data-a="controls">Commandes</button>
+      <button data-a="credits">Crédits</button>
+    </div>
+    <div class="foot">Fan game non officiel · usage personnel et local · cliquez dans le jeu pour capturer la souris, Échap pour la libérer.</div>
+  </div></div>
+
+  <div id="hud" class="hidden">
+    <div id="quest"><div id="q-cat"></div><div id="q-title"></div><div id="q-obj"></div><div id="q-dist"></div></div>
+    <div id="tr"><canvas id="minimap" width="180" height="180"></canvas><div id="zone-name"></div><div id="zone-count"></div></div>
+    <div id="bossbar" class="hidden"><div id="boss-name"></div><div class="bar" id="boss-hp"><i></i></div><div id="boss-phase"></div></div>
+    <div id="vitals"><div id="lvl"></div><div class="bar" id="hp"><i></i><b></b></div><div class="bar" id="mana"><i></i><b></b></div><div class="bar" id="xp"><i></i></div><div id="buffs"></div><span id="heal-count"></span></div>
+    <div id="hotbar"></div>
+    <div id="crosshair"></div><div id="hitmark"></div><div id="dmgdir"></div><div id="lockmark" class="hidden"></div>
+    <div id="prompt" class="hidden"></div><div id="hud-hint"></div>
+  </div>
+  <div id="toasts"></div><div id="banner"></div><div id="zonebanner"></div><div id="chapter"></div><div id="pops"></div><div id="saveicon"></div><div id="fps" class="hidden"></div>
+  <div id="subtitle" class="hidden"></div>
+  <div id="dialogue" class="hidden"><div id="dlg-who"></div><div id="dlg-text"></div><div id="dlg-choices"></div><div id="dlg-next"></div></div>
+  <div id="cine" class="hidden"><div id="cine-text"></div><div id="cine-skip">Échap / Espace : passer</div></div>
+  <div id="panel" class="hidden"></div>
+  <div id="defeat" class="hidden"><h2>Vous avez été vaincu</h2><p>Le Prince ne tombe jamais pour de bon.</p><div class="menu-list"><button data-a="retry">Réessayer ici</button><button data-a="load">Charger la sauvegarde automatique</button><button data-a="menu">Menu principal</button></div></div>
+</div>
+
+<script src="vendor/three.min.js"></script>
+<script src="src/core/util.js"></script>
+<script src="src/core/InputManager.js"></script>
+<script src="src/core/Renderer.js"></script>
+<script src="src/world/Textures.js"></script>
+<script src="src/world/CollisionSystem.js"></script>
+<script src="src/world/Builder.js"></script>
+<script src="src/world/Lighting.js"></script>
+<script src="src/world/Props.js"></script>
+<script src="src/world/World.js"></script>
+<script src="src/world/Architecture.js"></script>
+<script src="src/world/Castle.js"></script>
+<script src="src/world/SecretPassages.js"></script>
+<script src="src/actors/Humanoid.js"></script>
+<script src="src/player/Player.js"></script>
+<script src="src/player/CameraController.js"></script>
+<script src="src/magic/Particles.js"></script>
+<script src="src/magic/Spells.js"></script>
+<script src="src/magic/Potions.js"></script>
+<script src="src/npc/NPC.js"></script>
+<script src="src/npc/EnemyAI.js"></script>
+<script src="src/npc/BossAI.js"></script>
+<script src="src/quests/QuestManager.js"></script>
+<script src="src/dialogue/DialogueManager.js"></script>
+<script src="src/core/Progression.js"></script>
+<script src="src/core/SaveManager.js"></script>
+<script src="src/core/AudioManager.js"></script>
+<script src="src/story/Quests.js"></script>
+<script src="src/story/Dialogues.js"></script>
+<script src="src/story/Story.js"></script>
+<script src="src/story/Cinematics.js"></script>
+<script src="src/ui/UI.js"></script>
+<script src="src/core/Game.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>

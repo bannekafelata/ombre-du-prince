@@ -1,0 +1,13 @@
+boot ms 1091
+shot out/t_boot_0_menu.png
+{ mode: 'menu', actors: 0, quality: 'high' }
+shot out/t_boot_1_intro.png
+shot out/t_boot_2_play.png
+{
+  mode: 'play',
+  zone: 'quarters',
+  pos: [ -26.2, 0, 1.2 ],
+  quest: 'Prendre votre baguette sur le bureau'
+}
+PAGE ERRORS 0
+CONSOLE 0

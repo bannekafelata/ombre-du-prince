@@ -1,0 +1,26 @@
+boot ms 1131
+IA armure {"patrolMoved":true,"before":"patrol","afterSeen":"combat","reinforcements":["armor1:combat","armor3:search"],"playerHpLost":71}
+après fuite (30 s) play armor1:patrol,armor2:return,armor3:patrol
+Boss Dumbledore (20 s simulées) {"casts":6,"blinks":2,"summons":1,"waves":1,"shields":22,"phase":3,"playerDamage":122.27333333333354,"allies":["bella5"],"enemies":7}
+shot out/t_ai_0_boss.png
+perf low quarters {"fps":31,"calls":136,"tris":52834,"scale":1}
+perf low corridor {"fps":23,"calls":169,"tris":39530,"scale":1}
+perf low greathall {"fps":20,"calls":118,"tris":29218,"scale":0.92}
+perf low grandstair {"fps":20,"calls":194,"tris":75958,"scale":0.92}
+perf low library {"fps":20,"calls":177,"tris":56160,"scale":0.92}
+perf low astroTower {"fps":20,"calls":79,"tris":17990,"scale":0.92}
+perf high quarters {"fps":20,"calls":136,"tris":52834,"scale":0.92}
+perf high corridor {"fps":20,"calls":169,"tris":39530,"scale":0.8400000000000001}
+perf high greathall {"fps":20,"calls":118,"tris":29218,"scale":0.8400000000000001}
+perf high grandstair {"fps":20,"calls":194,"tris":75958,"scale":0.8400000000000001}
+perf high library {"fps":20,"calls":177,"tris":56160,"scale":0.8400000000000001}
+perf high astroTower {"fps":20,"calls":79,"tris":17990,"scale":0.8400000000000001}
+perf ultra quarters {"fps":20,"calls":136,"tris":52834,"scale":0.8400000000000001}
+perf ultra corridor {"fps":20,"calls":169,"tris":39530,"scale":0.8400000000000001}
+perf ultra greathall {"fps":20,"calls":118,"tris":29218,"scale":0.8400000000000001}
+perf ultra grandstair {"fps":20,"calls":194,"tris":75958,"scale":0.8400000000000001}
+perf ultra library {"fps":20,"calls":177,"tris":56160,"scale":0.7600000000000001}
+perf ultra astroTower {"fps":20,"calls":79,"tris":17990,"scale":0.7600000000000001}
+shot out/t_ai_1_ultra.png
+PAGE ERRORS 0
+CONSOLE 0

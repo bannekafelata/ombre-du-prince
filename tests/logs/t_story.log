@@ -1,0 +1,88 @@
+boot ms 1132
+CH2 Les secrets de Poudlard :: Parler à Hagrid dans le Hall d’entrée
+talk hagrid hagrid2
+shot out/t_story_0_hagrid.png
+legi available true
+sq_lantern? true
+Les secrets de Poudlard :: Passer par la Grande Salle puis saluer McGonagall au Grand escalier
+talk mcg mcg2
+Les secrets de Poudlard :: Retrouver Drago Malefoy au septième étage
+talk draco draco2
+legi « La Salle… il faut passer trois fois devant le mur en pensant très fort à un en
+shot out/t_story_1_legi.png
+rorKnown true La Salle sur Demande :: Ouvrir la Salle sur Demande : passer trois fois devant le mur nu
+rorOpen true La Salle sur Demande :: Retrouver les trois fragments de l’armoire (Lumos les fait briller)
+frag1 ok:Ramasser le fragment
+frag2 ok:Ramasser le fragment
+frag3 ok:Ramasser le fragment
+La Salle sur Demande :: Ouvrir la grille de la Réserve (mécanisme à symboles de la bibliothèque)
+shot out/t_story_2_ror.png
+talk hermione hermione2
+dialHint true
+dials true
+La Salle sur Demande :: Trouver le chemin vers la mezzanine de la Réserve
+spectres 2
+slide ok:Examiner l'étagère (un livre noir dépasse)
+La Salle sur Demande :: Récupérer le manuel du Prince
+book ok:Prendre le manuel du Prince sectum true
+La Salle sur Demande :: Réparer l’Armoire à disparaître
+shot out/t_story_3_mezzanine.png
+repair ok:Réparer l'Armoire à disparaître
+shot out/t_story_4_cabinetcine.png
+CH3 Les Mangemorts :: Accueillir Bellatrix Lestrange devant l’armoire
+talk bella bella1
+bella hostile enemy boss=true
+shot out/t_story_5_belladuel.png
+bella hp 150 player hp 140
+Les Mangemorts :: Écouter Bellatrix
+talk bella2 bella2
+statuePass true Les Mangemorts :: Ouvrir la statue du serpent dans les cachots
+statue ok:Murmurer le mot de passe de Bellatrix
+Les Mangemorts :: Descendre au repaire des Mangemorts
+shot out/t_story_6_lairCine.png
+Les Mangemorts :: Vous présenter devant le Seigneur des Ténèbres
+kneel ok:S’incliner devant le Seigneur des Ténèbres
+shot out/t_story_7_voldemort.png
+spells lumos,protego,expelliarmus,stupefy,legilimens,sectumsempra,endoloris,imperium,avada,smoke Les Mangemorts :: Traverser le gouffre sous forme de fumée noire (F, Espace pour monter)
+smoke true
+crossed Les Mangemorts :: Recevoir les ordres du Maître à l’autel
+altar ok:Recevoir l'ordre du Maître
+CH4 La trahison :: Hagrid garde le Hall d’entrée : l’endormir
+confront hagrid4
+hagrid hostile enemy
+shot out/t_story_8_hagrid.png
+La trahison :: Briser la première pierre de garde (estrade de la Grande Salle)
+ward1 true La trahison :: Vaincre McGonagall sur le palier du Grand escalier
+shot out/t_story_9_ward.png
+mcg hostile enemy
+La trahison :: Briser la deuxième pierre de garde (palier du Grand escalier)
+La trahison :: Obtenir le mot de passe de la gargouille
+talk mcg ko mcg_defeated
+La trahison :: Ouvrir le passage de la gargouille
+gargoyle ok:Parler à la gargouille
+La trahison :: Entrer dans le bureau du directeur
+La trahison :: Briser la troisième pierre de garde
+La trahison :: Consulter la Pensine du directeur
+pensieve ok:Plonger dans la Pensine
+shot out/t_story_10_pensieve.png
+CH5 La tour d’astronomie :: Rejoindre Drago et les Mangemorts au septième étage
+talk draco5 draco5
+La tour d’astronomie :: Neutraliser sans les blesser les élèves qui défendent la bibliothèque
+allies de0,de1
+shot out/t_story_11_students.png
+students hermione5:combat,ron5:combat,ginny5:combat
+La tour d’astronomie :: Allumer les trois sceaux de la tour : Lumos, Expelliarmus, Stupéfix
+astroOpen true La tour d’astronomie :: Monter au sommet de la tour d’astronomie
+shot out/t_story_12_towercine.png
+La tour d’astronomie :: Affronter Albus Dumbledore
+dumbledore enemy hp=650
+shot out/t_story_13_dumbledore.png
+shot out/t_story_14_phase2.png
+phase3 actors draco:neutral,hagrid4:neutral,mcg4:neutral,lspec0:enemy,lspec1:enemy,lspec2:enemy,hermione5:neutral,ron5:neutral,ginny5:neutral,de0:ally,de1:ally,dumb5:enemy,bella5:ally,harry5:enemy
+shot out/t_story_15_phase3.png
+shot out/t_story_16_ending.png
+END Le nouveau maître du château :: Exploration libre : trouvez tous les secrets du château freeRoam true chapter 6
+rep {"loyalty":61,"trust":80,"suspicion":35,"hostility":12} level 10 secrets ror,dials,stairs,statue,gargoyle,seals
+shot out/t_story_17_freeroam.png
+PAGE ERRORS 0
+CONSOLE 0

@@ -1,0 +1,5 @@
+{
+  "name": "ombre-du-prince-tests",
+  "private": true,
+  "dependencies": { "puppeteer-core": "^23.11.1" }
+}
